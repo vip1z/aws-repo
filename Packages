@@ -322,3 +322,25 @@ Size: 33197158
 MD5sum: 199baadc79d4e8e056c1c9a337b25243
 SHA1: 3105d86267ce1dc7f5648eb1054ead0d63e88bf5
 SHA256: 29db4e8104d3d050dffc2953259b528192ff78b0e87bed036136d251ec300b71
+
+Package: re.frida.server
+Name: Frida
+Version: 17.30.0
+Priority: optional
+Size: 23568384
+Installed-Size: 78524
+Architecture: iphoneos-arm64e
+Description: Observe and reprogram running programs.
+Homepage: https://frida.re/
+Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
+Author: Frida Developers <oleavr@nowsecure.com>
+Section: Development
+Conflicts: re.frida.server64
+Icon: https://vip1z.github.io/aws-repo/assets/icon.png
+SileoDepiction: https://vip1z.github.io/aws-repo/depiction/re.frida.server/sileo.json
+Header: https://vip1z.github.io/aws-repo/assets/header.png
+Filename: ./debs/re.frida.server_17.30.0_iphoneos-arm64e-roothide.deb
+Size: 23566268
+MD5sum: 987cc7be7f999a33b62306d36255a459
+SHA1: 367e9d065ed7a9421876dd3de236f6b6fb367819
+SHA256: 145677137d1ef0ef7db1c5259fa9f92a56abe0b7d5ff9da2aeac6bff021868c8

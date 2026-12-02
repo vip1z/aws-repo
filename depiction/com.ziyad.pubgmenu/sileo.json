@@ -6,7 +6,7 @@
  "views": [
   {
    "class": "DepictionMarkdownView",
-   "markdown": "Arabic RootHide menu with seven searchable item catalogs with independent radar ranges, multi-select photo filters, grass-density control, compact anchored images and match-state gating.",
+   "markdown": "منيو AWS PUBP بواجهة عربية وأيقونة ذئب شفافة، مع خيارات عرض قابلة للتخصيص.",
    "useSpacing": true
   },
   {
@@ -15,7 +15,7 @@
   {
    "class": "DepictionTableTextView",
    "title": "النسخة",
-   "text": "1.18.3"
+   "text": "1.18.4"
   },
   {
    "class": "DepictionTableTextView",

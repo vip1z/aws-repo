@@ -190,6 +190,27 @@ MD5sum: 96acdc47c76e776ecba38008d6ecfdde
 SHA1: 21e9d7c3a4db2ad19a84a0a517fe08574e9357a1
 SHA256: e5aa2c33ed1ae978730eef82732e24beeeace400c96d3989c0a1eef3b46a3180
 
+Package: com.ziyad.pubgmenu
+Name: AWS PUBP
+Version: 1.18.4
+Architecture: iphoneos-arm64e
+Maintainer: Ziyad
+Author: Ziyad
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.2)
+Description: منيو AWS PUBP بواجهة عربية وأيقونة ذئب شفافة، مع خيارات عرض قابلة للتخصيص.
+RootHide: true
+Tag: role::tweak, roothide::compatible
+Installed-Size: 12907
+Icon: https://vip1z.github.io/aws-repo/assets/icon.png
+SileoDepiction: https://vip1z.github.io/aws-repo/depiction/com.ziyad.pubgmenu/sileo.json
+Header: https://vip1z.github.io/aws-repo/assets/header.png
+Filename: ./debs/com.ziyad.pubgmenu_1.18.4_iphoneos-arm64e-roothide.deb
+Size: 11727540
+MD5sum: 3d63ec99e345a28b9fbd50017c84738d
+SHA1: b6b7c05f559d0ea9cfe5a6f91ed2cf400c38232d
+SHA256: b21f3f8ef5ddcdfee565eb9fd97b1f12ec020da86b59be8148a6521676e38802
+
 Package: com.ziyad.storever
 Name: AWS Store iOS 16
 Version: 1.1.0

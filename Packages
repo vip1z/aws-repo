@@ -273,27 +273,6 @@ Author: Ziyad
 Section: Tweaks
 Depends: firmware (>= 16.2), mobilesubstrate
 Architecture: iphoneos-arm64e
-Version: 0.6.2-49
-Installed-Size: 2960
-Conflicts: dev.ziyad.awsappearance
-Replaces: dev.ziyad.awsappearance
-Icon: https://vip1z.github.io/aws-repo/assets/icon.png
-SileoDepiction: https://vip1z.github.io/aws-repo/depiction/dev.ziyad.snapz/sileo.json
-Header: https://vip1z.github.io/aws-repo/assets/header.png
-Filename: ./debs/dev.ziyad.snapz_0.6.2-49_iphoneos-arm64e-roothide.deb
-Size: 1578174
-MD5sum: d15d4c4f25a786b34478a4079f153300
-SHA1: 130251a1480c45b4fcf4580808da9af77e2f7e2f
-SHA256: 6830cb8173a1845e79dc89c2ef45a6e868276b1a86d9937e57078144a5db782c
-
-Package: dev.ziyad.snapz
-Name: AWS Snapchat
-Description: إضافات سناب لـ RootHide مع زر تسجيل المشاهدة وخيار التخطي إلى السنابة التالية.
-Maintainer: Ziyad
-Author: Ziyad
-Section: Tweaks
-Depends: firmware (>= 16.2), mobilesubstrate
-Architecture: iphoneos-arm64e
 Version: 0.6.2-50
 Installed-Size: 2960
 Conflicts: dev.ziyad.awsappearance
@@ -327,6 +306,27 @@ Size: 1585574
 MD5sum: 56b856563617a874fadbb389e7b39463
 SHA1: cdf91b4b6a5bea36119a8e58e3b71e41bb3f346c
 SHA256: b5db83e87995448d6b40b93a71e077bd27b1772720fb54f00d553e81442e9a32
+
+Package: dev.ziyad.snapz
+Name: AWS Snapchat
+Description: إضافات سناب لـ RootHide مع زر تسجيل المشاهدة وخيار التخطي إلى السنابة التالية.
+Maintainer: Ziyad
+Author: Ziyad
+Section: Tweaks
+Depends: firmware (>= 16.2), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 0.6.2-52
+Installed-Size: 2960
+Conflicts: dev.ziyad.awsappearance
+Replaces: dev.ziyad.awsappearance
+Icon: https://vip1z.github.io/aws-repo/assets/icon.png
+SileoDepiction: https://vip1z.github.io/aws-repo/depiction/dev.ziyad.snapz/sileo.json
+Header: https://vip1z.github.io/aws-repo/assets/header.png
+Filename: ./debs/dev.ziyad.snapz_0.6.2-52_iphoneos-arm64e-roothide.deb
+Size: 1588438
+MD5sum: fd4e38ee29d3e9c0b45e812a491e88fd
+SHA1: c7444ec09360d56c49dc1d94a9feea79582579b8
+SHA256: 840293a4eed7a8daa8ff34cf99c0aee6e71ef97b7474e52a874a428c9bb63f1e
 
 Package: re.frida.server
 Priority: optional

@@ -275,27 +275,6 @@ Depends: firmware (>= 16.2), mobilesubstrate
 Conflicts: dev.ziyad.awsappearance
 Replaces: dev.ziyad.awsappearance
 Architecture: iphoneos-arm64e
-Version: 0.6.2-64
-Installed-Size: 2724
-Icon: https://vip1z.github.io/aws-repo/assets/icon.png
-SileoDepiction: https://vip1z.github.io/aws-repo/depiction/dev.ziyad.snapz/sileo.json
-Header: https://vip1z.github.io/aws-repo/assets/header.png
-Filename: ./debs/dev.ziyad.snapz_0.6.2-64_iphoneos-arm64e-roothide.deb
-Size: 1451708
-MD5sum: 1c6e96c7c32d6c0d39cd294df8ef4d96
-SHA1: fdbdee5ae57d636550c8eb5fb20c2949bf524100
-SHA256: 6f7f266543ebbbfae6e6d7778685b8b9ddb456751006ae9bcc3482cc6f5d271c
-
-Package: dev.ziyad.snapz
-Name: AWS Snapchat
-Description: إضافات سناب لـ RootHide مع زر تسجيل المشاهدة وخيار التخطي إلى السنابة التالية.
-Maintainer: Ziyad
-Author: Ziyad
-Section: Tweaks
-Depends: firmware (>= 16.2), mobilesubstrate
-Conflicts: dev.ziyad.awsappearance
-Replaces: dev.ziyad.awsappearance
-Architecture: iphoneos-arm64e
 Version: 0.6.2-65
 Installed-Size: 2772
 Icon: https://vip1z.github.io/aws-repo/assets/icon.png
@@ -327,6 +306,27 @@ Size: 1486252
 MD5sum: 1ce54c8ab730de23068a8369fde6d0da
 SHA1: 26b7b4bbb462fd2985d5ec4f4fdd12b904b9f300
 SHA256: eebc691a9299b0c3d53d943b877554cbd8570164b0d1167e3adc469812113783
+
+Package: dev.ziyad.snapz
+Name: AWS Snapchat
+Description: إضافات سناب لـ RootHide مع زر تسجيل المشاهدة وخيار التخطي إلى السنابة التالية.
+Maintainer: Ziyad
+Author: Ziyad
+Section: Tweaks
+Depends: firmware (>= 16.2), mobilesubstrate
+Conflicts: dev.ziyad.awsappearance
+Replaces: dev.ziyad.awsappearance
+Architecture: iphoneos-arm64e
+Version: 0.6.2-98
+Installed-Size: 1620
+Icon: https://vip1z.github.io/aws-repo/assets/icon.png
+SileoDepiction: https://vip1z.github.io/aws-repo/depiction/dev.ziyad.snapz/sileo.json
+Header: https://vip1z.github.io/aws-repo/assets/header.png
+Filename: ./debs/dev.ziyad.snapz_0.6.2-98_iphoneos-arm64e-roothide.deb
+Size: 359526
+MD5sum: 09680df9062d96139e6094e775301afe
+SHA1: 119c670429c822c0cd58d56eee8c4df9e1d688e0
+SHA256: 5aefb60a909e7384e5ede8b6fd35e8ab64f792fec12d3d5a2aaca14e40d6297f
 
 Package: re.frida.server
 Priority: optional
